@@ -1,5 +1,3 @@
-# QUICKSTART GUIDE
-
 ## Important!
 
 ⚠️ IMPORTANT: Use -- (double dash) with all commands!
