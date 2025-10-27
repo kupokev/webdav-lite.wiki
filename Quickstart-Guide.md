@@ -1,6 +1,8 @@
 # QUICKSTART GUIDE
 
-## ⚠️ IMPORTANT: Use -- (double dash) with all commands!
+## Important!
+
+⚠️ IMPORTANT: Use -- (double dash) with all commands!
 
 The `--` separates dotnet's arguments from your program's arguments.
 
