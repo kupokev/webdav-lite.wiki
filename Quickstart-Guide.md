@@ -62,6 +62,10 @@ dotnet run -- removeuser username
 
 # List all users
 dotnet run -- listusers
+
+# Change Password
+# Simply add the user again with a new password:
+dotnet run -- adduser admin newSecurePassword456
 ```
 
 ## Starting the Server
